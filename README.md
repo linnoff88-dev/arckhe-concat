@@ -1,6 +1,6 @@
 # Concat — editor de vídeo livre (fork ARCKHÉ AI)
 
-[![Concat — editor de vídeo livre](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-concat/guia/)
+[![Concat — editor de vídeo livre](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-concat/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -23,4 +23,4 @@ Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckh
 - O README original do autor está em [README.upstream.md](README.upstream.md).
 - Os workflows de build/release do autor e o `dependabot.yml` foram movidos para `.github/workflows-upstream/` para não rodarem aqui; o único workflow ativo publica o guia no GitHub Pages.
 
-Mais conteúdo aberto e gratuito em **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-concat)**.
+Mais conteúdo aberto e gratuito em **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-concat/guia/index.html)**.
