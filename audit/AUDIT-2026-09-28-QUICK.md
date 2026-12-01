@@ -97,7 +97,7 @@ running when this was written; score carried from 23 Sep and adjusted only by ha
 | 5 | 🟠 | 0.2.4 documents with reversed clips or preset animations open changed, no notice | `concat-project/src/doc.rs:62` |
 | 6 | 🟡 | Embedded API still opens a second GPU device (the #202 path) | `concat-api/src/lib.rs:179,761` |
 | 7 | 🟡 | `[[replaces]]` drops keyframes, is silent, skips user packages and templates | `concat-project/src/editor.rs:89` · `catalogue.rs:585` |
-| 8 | 🟡 | HDR proxies not regenerated for pre-0.2.5 imports | `concat/src/studio.rs:6123` · `model.rs:171` |
+| 8 | 🟡 | HDR proxies not regenerated for pre-0.2.5 imports | `arckhe-concat/src/studio.rs:6123` · `model.rs:171` |
 | 9 | 🟡 | Hub: heavy work in line, no `catch_unwind`, slow event reader silently dropped | `concat-server/src/hub.rs:58,83` |
 | 10 | 🟡 | Downgrade is one click with no gate | `updates.rs:141` · `settings.rs:447` |
 | 11 | 🟡 | No ceiling on frame size or rate in the model | `commands/timelines.rs:54` |

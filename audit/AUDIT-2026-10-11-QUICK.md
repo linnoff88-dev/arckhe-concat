@@ -16,7 +16,7 @@ Arrows are against the 9 Oct audit. Every crate was read in full by one of four 
 | Slint UI | 29 790 | +73 |
 | WGSL, packages | 1 764 | 0 |
 | Tests (`#[test]`) | 719 | +4 like for like |
-| Largest file `concat/src/studio.rs` | 10 689 | +254 |
+| Largest file `arckhe-concat/src/studio.rs` | 10 689 | +254 |
 
 Checks today: fmt clean · clippy 0 warnings · tests and perf see the full audit · locales 0 missing (the script crashes on a Windows console) · 23/23 models digested · CI on `main` red, 7 days.
 

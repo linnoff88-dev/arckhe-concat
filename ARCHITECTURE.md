@@ -28,7 +28,7 @@ sherpa-onnx are compiled in, ONNX Runtime is loaded for the models.
 | Downloadable models | 23, every one with a SHA-256, mirrored on the `models-v1` release |
 | Tests (`#[test]`) | 719 in 93 files |
 | `unsafe` sites | 68, all in FFmpeg, JNI, Wayland, mmap and platform calls |
-| Largest file | `concat/src/studio.rs`, 10 689 lines |
+| Largest file | `arckhe-concat/src/studio.rs`, 10 689 lines |
 | Toolchain | Rust 1.93, pinned in `src/rust-toolchain.toml`; Slint 1.18.1; wgpu 30; FFmpeg 7+ through ffmpeg-the-third 6 |
 
 ## 1. The crates and who depends on whom
@@ -225,7 +225,7 @@ flowchart TD
   opens, and `Catalogue::add` refuses a user package that claims a
   built-in's id, a bare id, or one already stood in for, with a reason.
 - Knobs are numbers; a `wheel` is three (`.x`, `.y`, `.m`), a `curve` up to
-  eight points, a `color` is RGBA packed into one. `concat/src/grading.rs`
+  eight points, a `color` is RGBA packed into one. `arckhe-concat/src/grading.rs`
   and `ui/inspector/grading.slint` draw them.
 - Every package draws its own **card** (`concat-host/src/cards.rs`): one
   reference still through the package at its defaults, drawn by the same
@@ -274,7 +274,7 @@ flowchart LR
   at start, asked for stream by stream only where the hardware is faster
   (not for 8-bit H.264). Any failure falls back to software from the last
   delivered frame.
-- **The monitor** (`concat-host/src/preview.rs`, `concat/src/panes/
+- **The monitor** (`concat-host/src/preview.rs`, `arckhe-concat/src/panes/
   monitor.rs`) asks for a frame in two calls: `frame_sources` on a worker,
   `texture_of` on the thread that owns the device, so decoded pictures go
   up once and no pixel comes back down. Full quality plays the files
@@ -302,7 +302,7 @@ flowchart LR
     samples["samples.rs: one audio decoder for<br/>peaks, the playback cache, the transcriber"]
     peaks["peaks.rs: min/max buckets<br/>at a fixed rate, streamed"]
     rec["record.rs: the microphone<br/>to a WAV in the project's audio folder"]
-    meters["concat/src/meters.rs: playback's<br/>peaks onto the Meters global, 30 Hz"]
+    meters["arckhe-concat/src/meters.rs: playback's<br/>peaks onto the Meters global, 30 Hz"]
     samples --> span
     samples --> peaks
     mix --> meters
@@ -311,7 +311,7 @@ flowchart LR
 ## 6. The window
 
 The window is one Slint tree published from Rust. The controller is
-`Studio` (`concat/src/studio.rs`); each pane owns its state and is changed
+`Studio` (`arckhe-concat/src/studio.rs`); each pane owns its state and is changed
 only by its own messages. Two kinds of state live in `Studio` and the line
 between them is the whole design: **the edit** is the engine's, read back
 from the open `Session` and written only as `Command`s; **the view**
@@ -345,7 +345,7 @@ sequenceDiagram
   native file dialog on its own turn of the loop with nothing borrowed,
   because on macOS a dialog pumps Slint's timers and the transport and
   meter timers borrow the studio too.
-- **Panes** (`concat/src/panes/`): captions, export, media bin, monitor,
+- **Panes** (`arckhe-concat/src/panes/`): captions, export, media bin, monitor,
   project sheet, relink, settings, speech, start, timeline view,
   voiceover. Each is `state + Msg + update + data`.
 - **What stays on the controller:** the gestures. A clip dragged,
@@ -361,7 +361,7 @@ sequenceDiagram
   that intersect the visible window plus one screen either side. During
   playback `spawn_frame` publishes only the picture.
 - **The monitor** draws on the window's own wgpu device
-  (`concat/src/gpu.rs`), created before the backend is selected so Slint
+  (`arckhe-concat/src/gpu.rs`), created before the backend is selected so Slint
   and the compositor share it; a frame is a texture Slint samples with no
   readback. On Android the backend owns its device and none is shared.
 - **The dock** (`dock.rs`, `ui/workspace/`) is a tree of splits and
@@ -481,7 +481,7 @@ that is running.
 | Thread or pool | Owner | What runs there |
 |---|---|---|
 | The event loop | Slint | every callback, `Studio::handle`, `publish`, drawing the monitor's texture, the transport and meter timers |
-| `host::spawn` threads | `concat/src/host.rs` | probes, saves, imports, caption and speech runs, anything a pane starts; results return by epoch |
+| `host::spawn` threads | `arckhe-concat/src/host.rs` | probes, saves, imports, caption and speech runs, anything a pane starts; results return by epoch |
 | The scheduler, 2-4 threads | `concat_host::scheduler()` → `Prefetcher` | frames ahead of the playhead, filmstrips, artwork, proxies; one thread kept clear of the low lanes |
 | Playback decode workers (2) and the cpal callback | `concat-host/src/playback.rs` | spans to PCM; the mix |
 | The export thread | `concat-host/src/export.rs` → `concat-export::render_on` | the paced decoders, the compositor on its own device, the encoder, the mix, the mux |
@@ -571,7 +571,7 @@ signs it; see section 13.
 | Parity | `concat-render/src/gpu/tests.rs` | the GPU against the CPU oracle by SSIM, one plan per feature; runs on lavapipe in CI, skips on WARP unless `CONCAT_REQUIRE_GPU` |
 | Hostile packages | `concat-effects/src/shader.rs` tests | the unbounded loop, the extra binding, the oversized table are refused |
 | Package fixtures | `fixtures.toml` per package | colours in and out through the shader (`[[probe]]`); chain strings at default, min and max |
-| Locales | `concat/src/i18n.rs` tests, `scripts/locales.py` | every shipped locale covers the inventory; the CJK face covers every character the locale files use |
+| Locales | `arckhe-concat/src/i18n.rs` tests, `scripts/locales.py` | every shipped locale covers the inventory; the CJK face covers every character the locale files use |
 
 What is not measured: the Slint repaint itself (`SLINT_DEBUG_PERFORMANCE`
 needs the window), and the window's 23 000 lines of Rust have 73 tests,
@@ -591,11 +591,11 @@ the Slint tree none.
 | decoding, the cache | `concat-media/src/decode.rs`, `pool.rs`, `prefetch.rs`, `hardware.rs` |
 | the sound | `concat-media/src/audio.rs` (export), `concat-host/src/playback.rs` (live) |
 | the export loop | `concat-export/src/lib.rs` (`render_on`), `resolve.rs` |
-| the monitor | `concat-host/src/preview.rs`, `concat/src/panes/monitor.rs` |
-| a sheet or a pane | `concat/src/panes/<name>.rs` and `concat/ui/` |
-| the gestures, the clipboard | `concat/src/studio.rs` |
-| threads and dialogs in the window | `concat/src/host.rs` |
-| a platform difference | `concat/src/platform.rs` |
+| the monitor | `concat-host/src/preview.rs`, `arckhe-concat/src/panes/monitor.rs` |
+| a sheet or a pane | `arckhe-concat/src/panes/<name>.rs` and `arckhe-concat/ui/` |
+| the gestures, the clipboard | `arckhe-concat/src/studio.rs` |
+| threads and dialogs in the window | `arckhe-concat/src/host.rs` |
+| a platform difference | `arckhe-concat/src/platform.rs` |
 | the API's verbs | `concat-api/src/message.rs`, `lib.rs` |
 | the server | `concat-server/src/lib.rs`, `json.rs`, `grpc.rs`, `token.rs`, `hub.rs` |
 | a model's source and digest | `models/manifest.toml`, `concat-host/src/models.rs` |

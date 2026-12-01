@@ -49,7 +49,7 @@ would rather not be bound by the GPL must take Slint under one of its other
 two licences and remove or replace Concat's AGPL-licensed code accordingly;
 the two cannot be mixed.
 
-Slint pulls in its Skia renderer (see `src/crates/concat/Cargo.toml`) along
+Slint pulls in its Skia renderer (see `src/crates/arckhe-concat/Cargo.toml`) along
 with winit and their transitive crates, which are
 predominantly MIT/Apache-2.0/BSD licensed. `cargo tree -p concat` gives the
 resolved set of any given build.
@@ -57,7 +57,7 @@ resolved set of any given build.
 ## Fonts
 
 The window and the title painter embed the interface's font into the binary
-(`src/crates/concat/build.rs`, `EmbedResourcesKind::EmbedFiles`, and
+(`src/crates/arckhe-concat/build.rs`, `EmbedResourcesKind::EmbedFiles`, and
 `include_bytes!` in `concat-text`), so a distributed binary carries it and its
 licence travels with it. The files and the full licence text are in
 `src/crates/concat-text/fonts/`.
@@ -98,20 +98,20 @@ OFL is the SIL Open Font License 1.1.
 - **Pixelify Sans** — The Pixelify Sans Project Authors. OFL. See `fonts/LICENSE-PixelifySans.txt`.
 - **Google Sans Code** — The Google Sans Code Project Authors. OFL. See `fonts/LICENSE-GoogleSansCode.txt`.
 - **Kosugi Maru** — Copyright MOTOYA Co., Ltd.. Apache License 2.0. See `fonts/LICENSE-KosugiMaru.txt`.
-- **Noto Sans CJK SC** (a subset: the Chinese, Korean and kana characters the interface falls back on) — Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'. OFL. See `src/crates/concat/fonts/LICENSE-NotoSansCJK.txt`.
-- **Noto Sans Arabic UI** 2.011 (a subset: the Arabic block and the characters the Arabic, Persian and Urdu interface uses) — Copyright 2022 The Noto Project Authors (https://github.com/notofonts/arabic). OFL. See `src/crates/concat/fonts/LICENSE-NotoSansArabicUI.txt`.
-- **Noto Sans Hebrew** 3.001 (a subset: the Hebrew block) — Copyright 2022 The Noto Project Authors (https://github.com/notofonts/hebrew). OFL. See `src/crates/concat/fonts/LICENSE-NotoSansHebrew.txt`.
-- **Noto Sans Devanagari** 2.007 (a subset: the Devanagari block) — Copyright 2022 The Noto Project Authors (https://github.com/notofonts/devanagari). OFL. See `src/crates/concat/fonts/LICENSE-NotoSansDevanagari.txt`.
-- **Noto Sans Bengali** 3.011 (a subset: the Bengali block) — Copyright 2022 The Noto Project Authors (https://github.com/notofonts/bengali). OFL. See `src/crates/concat/fonts/LICENSE-NotoSansBengali.txt`.
-- **Noto Sans Thai** 2.002 (a subset: the Thai block) — Copyright 2022 The Noto Project Authors (https://github.com/notofonts/thai). OFL. See `src/crates/concat/fonts/LICENSE-NotoSansThai.txt`.
+- **Noto Sans CJK SC** (a subset: the Chinese, Korean and kana characters the interface falls back on) — Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'. OFL. See `src/crates/arckhe-concat/fonts/LICENSE-NotoSansCJK.txt`.
+- **Noto Sans Arabic UI** 2.011 (a subset: the Arabic block and the characters the Arabic, Persian and Urdu interface uses) — Copyright 2022 The Noto Project Authors (https://github.com/notofonts/arabic). OFL. See `src/crates/arckhe-concat/fonts/LICENSE-NotoSansArabicUI.txt`.
+- **Noto Sans Hebrew** 3.001 (a subset: the Hebrew block) — Copyright 2022 The Noto Project Authors (https://github.com/notofonts/hebrew). OFL. See `src/crates/arckhe-concat/fonts/LICENSE-NotoSansHebrew.txt`.
+- **Noto Sans Devanagari** 2.007 (a subset: the Devanagari block) — Copyright 2022 The Noto Project Authors (https://github.com/notofonts/devanagari). OFL. See `src/crates/arckhe-concat/fonts/LICENSE-NotoSansDevanagari.txt`.
+- **Noto Sans Bengali** 3.011 (a subset: the Bengali block) — Copyright 2022 The Noto Project Authors (https://github.com/notofonts/bengali). OFL. See `src/crates/arckhe-concat/fonts/LICENSE-NotoSansBengali.txt`.
+- **Noto Sans Thai** 2.002 (a subset: the Thai block) — Copyright 2022 The Noto Project Authors (https://github.com/notofonts/thai). OFL. See `src/crates/arckhe-concat/fonts/LICENSE-NotoSansThai.txt`.
 - **Frijole** — The Frijole Project Authors. OFL. See `fonts/LICENSE-Frijole.txt`.
 - **Emilys Candy** — The Emilys Candy Project Authors. OFL. See `fonts/LICENSE-EmilysCandy.txt`.
 - **Mystery Quest** — The Mystery Quest Project Authors. OFL. See `fonts/LICENSE-MysteryQuest.txt`.
 - **Zen Tokyo Zoo** — The Zen Tokyo Zoo Project Authors. OFL. See `fonts/LICENSE-ZenTokyoZoo.txt`.
 
-The Noto faces in `src/crates/concat/fonts/` are the window's fallback for
+The Noto faces in `src/crates/arckhe-concat/fonts/` are the window's fallback for
 the scripts its own face does not draw, compiled into the binary
-(`src/crates/concat/src/fonts.rs`). Each is the Regular face from the
+(`src/crates/arckhe-concat/src/fonts.rs`). Each is the Regular face from the
 notofonts project's own release, cut down with fonttools' `pyftsubset`;
 the release, the SHA-256 of the archive it came in and the command that
 cut it are recorded beside each face in `fonts.rs`. A subset is a Modified

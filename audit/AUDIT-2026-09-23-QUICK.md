@@ -79,15 +79,15 @@ Same audit as `AUDIT-2026-09-23.md`, one screen. Each bar has 10 slots:
 | 0 | 🔴 | **`main` is red**: CI fails at fmt (8 files), 6 tests fail underneath | `ci.yml`, §1.2 of the full report |
 | 1 | 🔴 | Corrupt project opens empty, next save overwrites it | `concat-host/src/session.rs:95` |
 | 2 | 🔴 | Panicking scheduler job wedges the scheduler for good | `concat-media/src/prefetch.rs:355` |
-| 3 | 🔴 | Worker results land in whichever project is open | `concat/src/studio.rs:5376` |
+| 3 | 🔴 | Worker results land in whichever project is open | `arckhe-concat/src/studio.rs:5376` |
 | 4 | 🔴 | API writes any path; input sizes and line lengths unbounded | `concat-api/src/lib.rs:499,707` · `concat-server/src/json.rs:117` |
-| 5 | 🔴 | Window and Remote page are two engines on one folder | `concat/src/panes/settings.rs:403` |
+| 5 | 🔴 | Window and Remote page are two engines on one folder | `arckhe-concat/src/panes/settings.rs:403` |
 | 6 | 🔴 | 20 of 23 model downloads have no digest; 18 URLs unpinned | `models/manifest.toml` |
 | 7 | 🟠 | Hostile-package trial never runs; loop check trivial; no error scope | `concat-render/src/gpu.rs:850,1091` |
 | 8 | 🟠 | Ripple, freeze, fill-slot deep-copy every clip into undo | `concat-project/src/model.rs:1966` |
 | 9 | 🟠 | Stream start time ignored (MTS files offset) | `concat-media/src/decode.rs:743` |
 | 10 | 🟠 | Darken / Lighten maths wrong at partial opacity | `concat-render/src/compositor.rs:258` |
-| 11 | 🟠 | Art scan on every pointer event; full publish 30×/s | `concat/src/lib.rs:373` |
+| 11 | 🟠 | Art scan on every pointer event; full publish 30×/s | `arckhe-concat/src/lib.rs:373` |
 | 12 | 🟠 | CI is Linux-only until a tag; perf gate never runs; parity skips | `.github/workflows/ci.yml` |
 | 13 | 🟡 | Clamps in four places, they disagree | `concat-project/src/commands/properties.rs:28` |
 | 14 | 🟡 | E2E suite checks timing, not looks | `concat-host/tests/export.rs:915` |
@@ -95,7 +95,7 @@ Same audit as `AUDIT-2026-09-23.md`, one screen. Each bar has 10 slots:
 | 16 | 🟡 | 3–5 copies per frame; filter graph rebuilt per treated frame | `decode.rs:934`, `treat.rs:85` |
 | 17 | 🟡 | Hub thread does heavy work in line; gRPC fan-out under a mutex | `hub.rs:52,71` |
 | 18 | 🟡 | ONNX Runtime likely linked twice; pinned to an rc | `src/Cargo.toml:41` |
-| 19 | 🟡 | Speech only reachable from the window | `crates/concat/Cargo.toml` |
+| 19 | 🟡 | Speech only reachable from the window | `crates/arckhe-concat/Cargo.toml` |
 | 20 | 🟡 | Titles copy the whole font per render | `concat-text/src/lib.rs:268` |
 | 21 | ⚪ | Wrong H shortcut, ⌘ on every OS, "twelve" languages, dark colours in light theme | `settings.slint:671`, `tray.slint:127` |
 | 22 | ⚪ | Dead `ui/demo/` still imported | `app.slint:21` |

@@ -16,7 +16,7 @@ Arrows are against the 28 Sep audit. Every crate was read in full; nothing is pr
 | Slint UI | 28 796 | +1 450 |
 | WGSL, packages | 1 764 | +20 |
 | Tests (`#[test]`) | 676 | +26 |
-| Largest file `concat/src/studio.rs` | 10 029 | +568 |
+| Largest file `arckhe-concat/src/studio.rs` | 10 029 | +568 |
 
 ## 📊 The whole app
 

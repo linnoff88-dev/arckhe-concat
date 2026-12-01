@@ -31,7 +31,7 @@ Count: 🟠 ×4, 🟡 ×17 new, no 🔴.
 | Slint UI | 29 901 | +111 |
 | WGSL, packages | 1 764 | 0 |
 | Tests (`#[test]`) | 748 | +31 like for like |
-| Largest file `concat/src/studio.rs` | 10 866 | +177 |
+| Largest file `arckhe-concat/src/studio.rs` | 10 866 | +177 |
 
 Checks today:
 - fmt clean, clippy 0 warnings.

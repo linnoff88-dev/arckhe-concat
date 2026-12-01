@@ -28,11 +28,11 @@ description: |
 
 contents:
   - src: concat
-    dst: /opt/concat/concat
+    dst: /opt/arckhe-concat/concat
     file_info:
       mode: 0755
   - src: lib/*
-    dst: /opt/concat/lib/
+    dst: /opt/arckhe-concat/lib/
   - src: pkg/concat
     dst: /usr/bin/concat
     file_info:
@@ -42,9 +42,9 @@ contents:
   - src: concat.png
     dst: /usr/share/icons/hicolor/256x256/apps/concat.png
   - src: LICENSE
-    dst: /usr/share/doc/concat/LICENSE
+    dst: /usr/share/doc/arckhe-concat/LICENSE
   - src: THIRD_PARTY_NOTICES.md
-    dst: /usr/share/doc/concat/THIRD_PARTY_NOTICES.md
+    dst: /usr/share/doc/arckhe-concat/THIRD_PARTY_NOTICES.md
 
 # What the binary loads from the system rather than from lib/: the
 # toolkit the file dialogs use, sound, fonts and OpenGL. Named as each

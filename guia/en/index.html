@@ -1,25 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Concat â€” free video editor, a CapCut alternative</title>
 <meta name="description" content="Concat is a free, open-source video editor and CapCut alternative: automatic captions, AI voice, background removal, keyframes and 4K export, all local, with no account and no watermark.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-concat/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-concat/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-concat/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -50,7 +51,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -84,7 +85,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -119,7 +120,7 @@
     <a class="sec" href="#roadmap">Status</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">ðŸŒ™</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/concat" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-concat" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -133,11 +134,11 @@
       <div class="cta">
         <a class="btn" href="https://concatenate.pages.dev/" target="_blank" rel="noopener">â¬‡ Download Concat</a>
         <a class="btn ghost" href="#guia">Start the guide</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/concat" target="_blank" rel="noopener">View on GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-concat" target="_blank" rel="noopener">View on GitHub</a>
       </div>
       <p class="mut" style="font-size:.88rem;margin:.9em 0 0">Official download: <a href="https://concatenate.pages.dev/" target="_blank" rel="noopener">concatenate.pages.dev</a></p>
     </div>
-    <figure><img src="../assets/banner-en.jpg" alt="Concat banner: free video editor"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Concat banner: free video editor"></figure>
   </div>
 </header>
 
@@ -150,7 +151,7 @@
   <span class="chip">What it is</span>
   <h2>Everything you use in CapCut, without the catches</h2>
   <p class="sub">Open-source project by developer Jareer (<a href="https://github.com/jub0t/Concat" target="_blank" rel="noopener">jub0t/Concat</a>, AGPL-3.0 license), with over 5,000 stars on GitHub. This repository is ARCKHÉ's copy (fork) for study, with the guide in three languages.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" alt="Concat features: captions, voice, background, keyframes, effects and API" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Concat features: captions, voice, background, keyframes, effects and API" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>ðŸš« No watermark, no account</h3><p>Free forever: no subscription, no login and no feature locked behind payment.</p></div>
     <div class="card"><h3>ðŸ”’ 100% local</h3><p>Nothing is sent to the cloud. Captions (Whisper), voices and background cutout run on your machine, even offline.</p></div>
@@ -247,7 +248,7 @@ Settings â€º Models â€º Download</pre>
   <div class="step"><div class="b">7</div><div>
     <h3>Optional: run from source and the command line</h3>
     <p>To study the engine or let an agent edit. Commands from the repository itself:</p>
-<pre><span class="k">git clone</span> https://github.com/linnoff88-dev/concat && <span class="k">cd</span> concat/src
+<pre><span class="k">git clone</span> https://github.com/linnoff88-dev/arckhe-concat && <span class="k">cd</span> arckhe-concat/src
 <span class="k">cargo run -p concat</span>                          <span class="c"># the editor (debug mode)</span>
 <span class="k">cargo run -p concat-cli --</span> probe video.mp4     <span class="c"># reads the file info</span>
 <span class="k">cargo run -p concat-cli --</span> render video.mp4 out.mp4 --frames 120
@@ -280,7 +281,7 @@ Settings â€º Models â€º Download</pre>
   <div class="wrap">
     <div class="pill">Rust</div><div class="pill">wgpu</div><div class="pill">Slint</div><div class="pill">FFmpeg</div><div class="pill">whisper.cpp</div>
     <p style="margin-top:18px">Concat Â· original project by <a href="https://github.com/jub0t/Concat">jub0t/Concat</a> Â· fork
-      <a href="https://github.com/linnoff88-dev/concat">linnoff88-dev/concat</a> Â·
+      <a href="https://github.com/linnoff88-dev/arckhe-concat">linnoff88-dev/concat</a> Â·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

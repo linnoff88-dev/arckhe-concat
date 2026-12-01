@@ -100,7 +100,7 @@ scripts/ios-app.sh aarch64-apple-ios release                    # Concat.app
 `.github/workflows/mobile.yml` runs exactly this on every pull request
 and on a release tag, and keeps the FFmpeg builds cached. The window is one library: `concat` on the
 desktop and on iOS runs it from `main.rs`, `concat-android` from the
-activity's `android_main`, and `crates/concat/src/platform.rs` is where
+activity's `android_main`, and `crates/arckhe-concat/src/platform.rs` is where
 the three differ - how the backend is chosen, how files are picked, and
 whether there is a title strip to drag.
 
