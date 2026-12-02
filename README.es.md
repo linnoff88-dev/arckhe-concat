@@ -1,4 +1,4 @@
-# Concat ê¢â¬â editor de video libre (fork ARCKHê)
+# Concat ê¢â¬â editor de video libre (fork ARCKHÉ)
 
 [![Concat ê¢â¬â editor de video libre](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-concat/
 
@@ -19,8 +19,8 @@ GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/
 ## Sobre este fork
 
 - Proyecto original: [jub0t/Concat](https://github.com/jub0t/Concat), de Jareer, licencia **AGPL-3.0**. El nombre y el logo Concat son marca del autor ([TRADEMARK.md](TRADEMARK.md)): una versiêÂ³n modificada distribuida necesita otro nombre.
-- Este fork de ARCKHê es para estudio y trae la guêÂ­a en PT/EN/ES. El cêÂ³digo no fue modificado.
+- Este fork de ARCKHÉ es para estudio y trae la guêÂ­a en PT/EN/ES. El cêÂ³digo no fue modificado.
 - El README original del autor estêÂ¡ en [README.upstream.md](README.upstream.md).
 - Los workflows de build/release del autor y el `dependabot.yml` se movieron a `.github/workflows-upstream/` para que no se ejecuten aquêÂ­; el êÂºnico workflow activo publica la guêÂ­a en GitHub Pages.
 
-MêÂ¡s contenido abierto y gratuito en **[ARCKHê AI](https://ARCKHê AI)**.
+MêÂ¡s contenido abierto y gratuito en **[ARCKHÉ AI](https://ARCKHÉ AI)**.
