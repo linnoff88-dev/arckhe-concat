@@ -19,7 +19,7 @@ carry their own maintainers' signatures where they have them.
 
 - Every signed file is built by GitHub Actions from a tagged commit of
   <https://github.com/jub0t/concat>, by the workflows in
-  [`.github/workflows`](.github/workflows) (`release.yml`, which calls
+  [`https://linnoff88-dev.github.io/arckhe-concat/`](https://linnoff88-dev.github.io/arckhe-concat/) (`release.yml`, which calls
   `build-app.yml`). Nothing built on a person's machine is signed.
 - A release is built only after the tests pass on the tagged commit, and each
   Windows bundle is launched before it is uploaded (see

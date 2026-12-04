@@ -1,6 +1,6 @@
 # Concat â€” free video editor (ARCKHÉ fork)
 
-[![Concat â€” free video editor](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-concat/
+[![Concat â€” free video editor](https://linnoff88-dev.github.io/arckhe-concat/guia/)](https://linnoff88-dev.github.io/arckhe-concat/
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
