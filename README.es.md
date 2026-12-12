@@ -23,4 +23,4 @@ Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe
 - El README original del autor está en [README.upstream.md](README.upstream.md).
 - Los workflows de build/release del autor y el `dependabot.yml` se movieron a `.github/workflows-upstream/` para que no se ejecuten aquí; el único workflow activo publica la guía en GitHub Pages.
 
-Más contenido abierto y gratuito en **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)**.
+Más contenido abierto y gratuito en **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-concat/arckhe-ai/)**.
